@@ -1,0 +1,41 @@
+# Android / Kotlin / Gradle
+.gradle/
+build/
+*/build/
+.idea/
+*.iml
+local.properties
+
+# Android Studio
+.DS_Store
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# APK / AAB / Outputs
+app/build/outputs/
+*.apk
+*.aab
+
+# Keystores (do not commit real keys)
+*.jks
+*.keystore
+
+# Editors
+.vscode/
+
+# Room / SQLite databases (optional)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite-journal
+
+# NDK / Cache
+.cxx/
+
+# Intermediates
+app/build/intermediates/
+app/build/tmp/

@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">WhatsClone</string>
+    
+    <!-- Main Activity -->
+    <string name="add_contact">Add Contact</string>
+    
+    <!-- Contact -->
+    <string name="contact_name">Contact Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="save_contact">Save Contact</string>
+    <string name="update_contact">Update Contact</string>
+    <string name="select_image">Select Image</string>
+    <string name="name_required">Name is required</string>
+    <string name="phone_required">Phone number is required</string>
+    <string name="contact_added">Contact added successfully</string>
+    <string name="contact_updated">Contact updated successfully</string>
+    
+    <!-- Chat -->
+    <string name="type_message">Type a message...</string>
+    <string name="send_message">Send Message</string>
+    <string name="auto_response">Auto Response</string>
+    
+    <!-- Auto Responses -->
+    <string name="auto_responses">Auto Responses</string>
+    <string name="add_auto_response">Add Auto Response</string>
+    <string name="edit_auto_response">Edit Auto Response</string>
+    <string name="select_contact">Select Contact</string>
+    <string name="contact_auto_responses">Contact Auto Responses</string>
+    <string name="contact_auto_response_description">Manage auto-responses for this contact. Contact-specific responses will override global ones.</string>
+    <string name="contact_specific_only">Only for this contact</string>
+    <string name="contact_specific_help">When enabled, this response will only work for this contact. When disabled, it becomes a global response.</string>
+    <string name="keyword">Keyword</string>
+    <string name="response"></string>
+    <string name="enabled">Enabled</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Contact Options -->
+    <string name="edit_contact_info">Edit Contact Info</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="delete_contact_confirmation">Are you sure you want to delete %1$s? This action cannot be undone.</string>
+    
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>
